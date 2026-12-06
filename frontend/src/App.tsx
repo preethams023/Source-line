@@ -11,7 +11,7 @@ import { ChatMessageItem } from "./components/ChatMessageItem";
 import { Sidebar } from "./components/Sidebar";
 import type { ChatMessage, Source, Thread } from "./types";
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, "") ?? "";
+const API_BASE = ((import.meta.env.VITE_API_BASE_URL as string | undefined) || (import.meta.env.VITE_API_URL as string | undefined) || "https://source-line-backend.onrender.com").replace(/\/+$/, "");
 
 const STARTER_PROMPTS = [
   "Compare Gemini 2.5 Flash and traditional RAG architectures for agentic search.",
