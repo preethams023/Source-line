@@ -88,6 +88,8 @@ app = FastAPI(
 )
 
 allowed_origins = [
+    "https://source-line.vercel.app",
+    "https://source-line-nkrbbb5xo-eclipse-c1d4.vercel.app",
     "http://localhost:5173",
     "http://127.0.0.1:5173",
 ]
